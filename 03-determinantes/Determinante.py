@@ -24,6 +24,8 @@ print(B)
 
 print(B.shape)
 
-print(det(B))
-
-print(array)
+#Só matrizes quadradas têm determinante. B é 3x6, então det(B) daria erro:
+try:
+    print(det(B))
+except np.linalg.LinAlgError as erro:
+    print("Não existe determinante de matriz não quadrada:", erro)
