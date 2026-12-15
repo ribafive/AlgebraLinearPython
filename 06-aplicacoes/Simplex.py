@@ -17,7 +17,7 @@ b_ub = np.append(b_ub, [0.0250])
 
 A_ub
 
-res = linprog(c, A_eq=A_eq, b_eq=b_eq, A_ub=A_ub, b_ub=b_ub, method='simplex', options = {'disp': True, 'maxiter': 1000})
+res = linprog(c, A_eq=A_eq, b_eq=b_eq, A_ub=A_ub, b_ub=b_ub, method='highs', options = {'disp': True, 'maxiter': 1000})
 
 print("Valor ótimo: ", -res.fun)
 print( "X:")

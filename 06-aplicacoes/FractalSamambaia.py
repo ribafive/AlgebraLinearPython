@@ -40,8 +40,8 @@ for i in range (n):
     else:
         v = A4.dot(v)+t4
 
-    x.append(float(v[0]))
-    y.append(float(v[1]))
+    x.append(float(v[0, 0]))
+    y.append(float(v[1, 0]))
 
 plt.plot(x,y, '.r')
 
